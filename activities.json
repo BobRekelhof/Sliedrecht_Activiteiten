@@ -1,24 +1,8 @@
 {
-  "updated_at": "28-11-2026 08:37",
+  "updated_at": "29-11-2026 08:11",
   "source": "https://sliedrechtdoet.nl/agenda",
   "count": 70,
   "activities": [
-    {
-      "title": "Creëer kleurrijke herinneringen met je buren!",
-      "organizer": "",
-      "desc": "Ama Burenkleuren sadece sanattan ibaret değil. Yeni insanlarla tanışıyoruz, birbirimizi daha iyi tanıyoruz, hikayeler paylaşıyoruz ve birlikte sıcak, birbirine bağlı bir mahalle inşa ediyoruz. Çünkü renksiz bir mahalle olmaz! ❤️",
-      "url": "https://sliedrechtdoet.nl/agenda/154243/2026-11-28/creeer-kleurrijke-herinneringen-met-je-buren",
-      "location": "",
-      "time": "28 november 2026 van 11:00 tot 12:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 1,
-        "inpakker": 0
-      },
-      "dominant_profile": "ontdekker"
-    },
     {
       "title": "Elke maandag: Gezellige ontmoetingsmorgen",
       "organizer": "",
@@ -498,6 +482,22 @@
         "inpakker": 3
       },
       "dominant_profile": "inpakker"
+    },
+    {
+      "title": "Creëer kleurrijke herinneringen met je buren!",
+      "organizer": "",
+      "desc": "Ama Burenkleuren sadece sanattan ibaret değil. Yeni insanlarla tanışıyoruz, birbirimizi daha iyi tanıyoruz, hikayeler paylaşıyoruz ve birlikte sıcak, birbirine bağlı bir mahalle inşa ediyoruz. Çünkü renksiz bir mahalle olmaz! ❤️",
+      "url": "https://sliedrechtdoet.nl/agenda/154243/2026-12-05/creeer-kleurrijke-herinneringen-met-je-buren",
+      "location": "",
+      "time": "5 december 2026 van 11:00 tot 12:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 1,
+        "inpakker": 0
+      },
+      "dominant_profile": "ontdekker"
     },
     {
       "title": "Dag 5 Advent  – Inloop Pand 33",
@@ -1001,7 +1001,7 @@
       "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
       "url": "https://sliedrechtdoet.nl/agenda/155438/2026-12-22/dag-22-advent--creatief-aan-de-slag",
       "location": "",
-      "time": "22 december 2026 van 13:00 tot 15:00 uur",
+      "time": "22 december 2026 van 09:30 tot 11:30 uur",
       "frequency": "",
       "scores": {
         "buitenmens": 0,
