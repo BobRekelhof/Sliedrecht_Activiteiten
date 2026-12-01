@@ -1,56 +1,8 @@
 {
-  "updated_at": "30-11-2026 09:18",
+  "updated_at": "01-12-2026 16:54",
   "source": "https://sliedrechtdoet.nl/agenda",
   "count": 70,
   "activities": [
-    {
-      "title": "Elke maandag: Gezellige ontmoetingsmorgen",
-      "organizer": "",
-      "desc": "Elke maandag is er een gezellige ontmoetingsmorgen in de groene huiskamer, op de moestuin in Sliedrecht voor jong en oud. Gezellig met elkaar kletsen onder genot van koffie en/of thee met wat lekkers!  We hebben een leuk wisselt programma, soms een crea activiteit of we hebben een leuk thema waar een gastspreker voor komt.",
-      "url": "https://sliedrechtdoet.nl/agenda/152903/2026-11-30/elke-maandag-gezellige-ontmoetingsmorgen",
-      "location": "",
-      "time": "30 november 2026 van 09:00 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 2
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Leer Nederlands op de Moestuin",
-      "organizer": "",
-      "desc": "Iedere maandagmorgen wordt er taalles gegeven op de moestuin voor iedereen die, de Nederlandse taal beter wil leren.",
-      "url": "https://sliedrechtdoet.nl/agenda/152904/2026-11-30/leer-nederlands-op-de-moestuin-2",
-      "location": "",
-      "time": "30 november 2026 van 09:00 tot 10:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 1,
-        "inpakker": 2
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Wandel je fit met de Nationale Wandeluitdaging",
-      "organizer": "",
-      "desc": "AV Passaat start op maandag 15 juni 2026 om 19.00 uur met de Nationale Wandeluitdaging. Wekelijks organiseren we een wandeltraining, waarbij we je in 20 weken leren wat het met je lichaam doet, maar ook met je hoofd. Je voelt je vrolijker en meer ontspannen. Daarnaast is het gezellig om samen met anderen te bewegen en leer je hierdoor nieuwe mensen kennen.",
-      "url": "https://sliedrechtdoet.nl/agenda/145849/2026-11-30/wandel-je-fit-met-de-nationale-wandeluitdaging-2",
-      "location": "",
-      "time": "30 november 2026 van 19:00 tot 20:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 2,
-        "inpakker": 3
-      },
-      "dominant_profile": "ontdekker"
-    },
     {
       "title": "Laat je inspireren tijdens koffie met...",
       "organizer": "",
@@ -388,22 +340,6 @@
       "dominant_profile": "buurtgenoot"
     },
     {
-      "title": "🌿Laatste HSP-Café",
-      "organizer": "",
-      "desc": "Het HSP Café, een fijne plek om andere hoogsensitieve mensen te ontmoeten, ervaringen uit te wisselen en herkenning te vinden bij elkaar.",
-      "url": "https://sliedrechtdoet.nl/agenda/146789/2026-12-04/laatste-hsp-cafe",
-      "location": "",
-      "time": "4 december 2026 van 10:00 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
       "title": "kom gerust eens langs",
       "organizer": "",
       "desc": "Wil je dat nog meer mensen meedoen? Nodig ze uit!",
@@ -532,6 +468,38 @@
       "dominant_profile": "buitenmens"
     },
     {
+      "title": "Elke maandag: Gezellige ontmoetingsmorgen",
+      "organizer": "",
+      "desc": "Elke maandag is er een gezellige ontmoetingsmorgen in de groene huiskamer, op de moestuin in Sliedrecht voor jong en oud. Gezellig met elkaar kletsen onder genot van koffie en/of thee met wat lekkers!  We hebben een leuk wisselt programma, soms een crea activiteit of we hebben een leuk thema waar een gastspreker voor komt.",
+      "url": "https://sliedrechtdoet.nl/agenda/152903/2026-12-07/elke-maandag-gezellige-ontmoetingsmorgen",
+      "location": "",
+      "time": "7 december 2026 van 09:00 tot 12:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 2
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Leer Nederlands op de Moestuin",
+      "organizer": "",
+      "desc": "Iedere maandagmorgen wordt er taalles gegeven op de moestuin voor iedereen die, de Nederlandse taal beter wil leren.",
+      "url": "https://sliedrechtdoet.nl/agenda/152904/2026-12-07/leer-nederlands-op-de-moestuin-2",
+      "location": "",
+      "time": "7 december 2026 van 09:00 tot 10:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 1,
+        "inpakker": 2
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
       "title": "Dag 7 Advent – Spelletjesmiddag",
       "organizer": "",
       "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
@@ -546,6 +514,22 @@
         "inpakker": 0
       },
       "dominant_profile": "buurtgenoot"
+    },
+    {
+      "title": "Wandel je fit met de Nationale Wandeluitdaging",
+      "organizer": "",
+      "desc": "AV Passaat start op maandag 15 juni 2026 om 19.00 uur met de Nationale Wandeluitdaging. Wekelijks organiseren we een wandeltraining, waarbij we je in 20 weken leren wat het met je lichaam doet, maar ook met je hoofd. Je voelt je vrolijker en meer ontspannen. Daarnaast is het gezellig om samen met anderen te bewegen en leer je hierdoor nieuwe mensen kennen.",
+      "url": "https://sliedrechtdoet.nl/agenda/145849/2026-12-07/wandel-je-fit-met-de-nationale-wandeluitdaging-2",
+      "location": "",
+      "time": "7 december 2026 van 19:00 tot 20:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 2,
+        "inpakker": 3
+      },
+      "dominant_profile": "ontdekker"
     },
     {
       "title": "Een Avond vol Herinneringen",
@@ -756,6 +740,22 @@
       "dominant_profile": "ontdekker"
     },
     {
+      "title": "Hoe werkt de naaimachine",
+      "organizer": "",
+      "desc": "Wil je dat nog meer mensen meedoen? Nodig ze uit!",
+      "url": "https://sliedrechtdoet.nl/agenda/156812/2026-12-12/hoe-werkt-de-naaimachine",
+      "location": "",
+      "time": "12 december 2026 van 10:00 tot 15:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 0,
+        "buurtgenoot": 0,
+        "inpakker": 0
+      },
+      "dominant_profile": "buurtgenoot"
+    },
+    {
       "title": "Nieuwe gratis rondleiding door het museumgebouw",
       "organizer": "",
       "desc": "Op zaterdag 17 oktober, 7 november en 12 december is er een nieuwe rondleiding te volgen in het museum. Dit is een unieke kans om meer te weten te komen over de geschiedenis van het woonhuis waar het museum zich al vijftig jaar in bevindt.Tijdens de rondleiding maken bezoekers een sfeervolle wandeling langs marmeren gangen, glas-in-loodramen, verborgen kelders en de authentieke keuken van het woon",
@@ -937,7 +937,7 @@
       "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
       "url": "https://sliedrechtdoet.nl/agenda/155434/2026-12-18/dag-18-advent--interculturele-maaltijd-bereid-met-vluchtelingen",
       "location": "",
-      "time": "18 december 2026 van 18:00 tot 20:30 uur",
+      "time": "18 december 2026 van 17:00 tot 20:30 uur",
       "frequency": "",
       "scores": {
         "buitenmens": 0,
