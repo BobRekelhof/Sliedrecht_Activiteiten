@@ -1,88 +1,8 @@
 {
-  "updated_at": "14-12-2026 15:04",
+  "updated_at": "15-12-2026 19:57",
   "source": "https://sliedrechtdoet.nl/agenda",
-  "count": 46,
+  "count": 44,
   "activities": [
-    {
-      "title": "Kom een kerstboompje maken in de Groene Huiskamer!",
-      "organizer": "",
-      "desc": "We gaan met elkaar aan de slag met allerlei leuke spulletjes, om een leuk kerstboompje te maken voor op de tafel of aan iemand te geven.",
-      "url": "https://sliedrechtdoet.nl/agenda/150789/2026-12-14/kom-een-kerstboompje-maken-in-de-groene-huiskamer",
-      "location": "",
-      "time": "14 december 2026 van 09:00 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 0,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "Elke maandag: Gezellige ontmoetingsmorgen",
-      "organizer": "",
-      "desc": "Elke maandag is er een gezellige ontmoetingsmorgen in de groene huiskamer, op de moestuin in Sliedrecht voor jong en oud. Gezellig met elkaar kletsen onder genot van koffie en/of thee met wat lekkers!  We hebben een leuk wisselt programma, soms een crea activiteit of we hebben een leuk thema waar een gastspreker voor komt.",
-      "url": "https://sliedrechtdoet.nl/agenda/152903/2026-12-14/elke-maandag-gezellige-ontmoetingsmorgen",
-      "location": "",
-      "time": "14 december 2026 van 09:00 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 2
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Leer Nederlands op de Moestuin",
-      "organizer": "",
-      "desc": "Iedere maandagmorgen wordt er taalles gegeven op de moestuin voor iedereen die, de Nederlandse taal beter wil leren.",
-      "url": "https://sliedrechtdoet.nl/agenda/152904/2026-12-14/leer-nederlands-op-de-moestuin-2",
-      "location": "",
-      "time": "14 december 2026 van 09:00 tot 10:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 1,
-        "inpakker": 2
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Wandel je fit met de Nationale Wandeluitdaging",
-      "organizer": "",
-      "desc": "AV Passaat start op maandag 15 juni 2026 om 19.00 uur met de Nationale Wandeluitdaging. Wekelijks organiseren we een wandeltraining, waarbij we je in 20 weken leren wat het met je lichaam doet, maar ook met je hoofd. Je voelt je vrolijker en meer ontspannen. Daarnaast is het gezellig om samen met anderen te bewegen en leer je hierdoor nieuwe mensen kennen.",
-      "url": "https://sliedrechtdoet.nl/agenda/145849/2026-12-14/wandel-je-fit-met-de-nationale-wandeluitdaging-2",
-      "location": "",
-      "time": "14 december 2026 van 19:00 tot 20:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 2,
-        "inpakker": 3
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Dag 14 Advent – Open Kerk",
-      "organizer": "",
-      "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
-      "url": "https://sliedrechtdoet.nl/agenda/155429/2026-12-14/dag-14-advent--open-kerk",
-      "location": "",
-      "time": "14 december 2026 van 19:00 tot 19:45 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
     {
       "title": "Dag 15 Advent– Koffie en een praatje",
       "organizer": "",
@@ -468,6 +388,22 @@
       "dominant_profile": "buurtgenoot"
     },
     {
+      "title": "Bezoek de kleine ondernemers fair",
+      "organizer": "",
+      "desc": "Een gezellige fair vol met leuke hebbedingen van de ondernemers uit Sliedrecht.",
+      "url": "https://sliedrechtdoet.nl/agenda/157880/2026-12-19/bezoek-de-kleine-ondernemers-fair",
+      "location": "",
+      "time": "19 december 2026 van 10:00 tot 15:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 0,
+        "buurtgenoot": 2,
+        "inpakker": 0
+      },
+      "dominant_profile": "buurtgenoot"
+    },
+    {
       "title": "Dag 19 Advent – Kerstgezelligheid tijdens open kerk op de Kerkbuurt",
       "organizer": "",
       "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
@@ -498,6 +434,38 @@
         "inpakker": 0
       },
       "dominant_profile": "buurtgenoot"
+    },
+    {
+      "title": "Elke maandag: Gezellige ontmoetingsmorgen",
+      "organizer": "",
+      "desc": "Elke maandag is er een gezellige ontmoetingsmorgen in de groene huiskamer, op de moestuin in Sliedrecht voor jong en oud. Gezellig met elkaar kletsen onder genot van koffie en/of thee met wat lekkers!  We hebben een leuk wisselt programma, soms een crea activiteit of we hebben een leuk thema waar een gastspreker voor komt.",
+      "url": "https://sliedrechtdoet.nl/agenda/152903/2026-12-21/elke-maandag-gezellige-ontmoetingsmorgen",
+      "location": "",
+      "time": "21 december 2026 van 09:00 tot 12:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 2
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Leer Nederlands op de Moestuin",
+      "organizer": "",
+      "desc": "Iedere maandagmorgen wordt er taalles gegeven op de moestuin voor iedereen die, de Nederlandse taal beter wil leren.",
+      "url": "https://sliedrechtdoet.nl/agenda/152904/2026-12-21/leer-nederlands-op-de-moestuin-2",
+      "location": "",
+      "time": "21 december 2026 van 09:00 tot 10:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 1,
+        "inpakker": 2
+      },
+      "dominant_profile": "ontdekker"
     },
     {
       "title": "Dag 21 Advent – Wandel mee met Youth Alpha",
