@@ -1,120 +1,8 @@
 {
-  "updated_at": "15-12-2026 19:57",
+  "updated_at": "16-12-2026 12:00",
   "source": "https://sliedrechtdoet.nl/agenda",
-  "count": 44,
+  "count": 45,
   "activities": [
-    {
-      "title": "Dag 15 Advent– Koffie en een praatje",
-      "organizer": "",
-      "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
-      "url": "https://sliedrechtdoet.nl/agenda/155430/2026-12-15/dag-15-advent-koffie-en-een-praatje",
-      "location": "",
-      "time": "15 december 2026 van 10:00 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "Laat je inspireren tijdens koffie met...",
-      "organizer": "",
-      "desc": "Samen koffie drinken, mensen ontmoeten en nieuwe kennis opdoen: dat is Koffie met... in het kort. Dus kom langs en laat je verrassen door interessante presentaties en sprekers.",
-      "url": "https://sliedrechtdoet.nl/agenda/118472/2026-12-15/laat-je-inspireren-tijdens-koffie-met",
-      "location": "",
-      "time": "15 december 2026 van 10:30 tot 11:45 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Koffie met...",
-      "organizer": "",
-      "desc": "Samen koffie drinken, mensen ontmoeten en nieuwe kennis opdoen: dat is Koffie met… in het kort. Dus kom langs en laat je verrassen door interessante presentaties en sprekers.",
-      "url": "https://sliedrechtdoet.nl/agenda/149126/2026-12-15/koffie-met-14",
-      "location": "",
-      "time": "15 december 2026 van 10:30 tot 12:00 uur",
-      "frequency": "wekelijks",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Informatiepunt Digitale Overheid",
-      "organizer": "",
-      "desc": "We regelen steeds meer online. Het aanvragen van een rijbewijs, paspoort of huurtoeslag of het betalen van een boete. Kun je wel wat hulp gebruiken? Kom langs bij het gratis Informatiepunt Digitale Overheid (IDO). Je bent welkom zonder afspraak.",
-      "url": "https://sliedrechtdoet.nl/agenda/149136/2026-12-15/informatiepunt-digitale-overheid-13",
-      "location": "",
-      "time": "15 december 2026 van 13:00 tot 15:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 0,
-        "inpakker": 3
-      },
-      "dominant_profile": "inpakker"
-    },
-    {
-      "title": "Aangehaakt",
-      "organizer": "",
-      "desc": "Ben je creatief, kom dan gezellig naar Aangehaakt! Er is gelegenheid om patronen uit te wisselen, inspiratie op te doen en van elkaar te leren. Beginner of gevorderde, jong of oud, iedereen is welkom. Neem zelf je wol, haak en/of breiwerk mee, dan zorgen wij voor de koffie en thee.",
-      "url": "https://sliedrechtdoet.nl/agenda/129383/2026-12-15/aangehaakt",
-      "location": "",
-      "time": "15 december 2026 van 14:00 tot 16:00 uur",
-      "frequency": "wekelijks",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 3
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Voorlezen en kleuren in het thema van het boek!",
-      "organizer": "",
-      "desc": "Elke dinsdag van 15:00 - 16:00 uur kun je in de bibliotheek in Sliedrecht luisteren naar de mooiste, grappigste verhalen. Tijdens of na het voorlezen kun je gezellig kleuren in het thema van het boek.",
-      "url": "https://sliedrechtdoet.nl/agenda/133610/2026-12-15/voorlezen-en-kleuren-in-het-thema-van-het-boek",
-      "location": "",
-      "time": "15 december 2026 van 15:00 tot 16:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Beweeg onder begeleiding",
-      "organizer": "",
-      "desc": "Iedere week bewegen we onder begeleiding van een fysiotherapeut in warm water van 32 graden. We doen speciale oefeningen voor mensen met o.a. reuma.",
-      "url": "https://sliedrechtdoet.nl/agenda/151380/2026-12-15/beweeg-onder-begeleiding",
-      "location": "",
-      "time": "15 december 2026 van 19:30 tot 20:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 0,
-        "inpakker": 3
-      },
-      "dominant_profile": "inpakker"
-    },
     {
       "title": "Taaloefengroep voor vrouwen",
       "organizer": "",
@@ -420,6 +308,22 @@
       "dominant_profile": "buurtgenoot"
     },
     {
+      "title": "Kerstvakantie in het Nationaal Baggermuseum: kom ontdekken, speuren en bouwen!",
+      "organizer": "",
+      "desc": "Openingstijden in de kerstvakantie (13.30 – 17.00 uur): zaterdag 19 december, woensdag 23 december, woensdag 30 december, zaterdag 2 januari 2027.",
+      "url": "https://sliedrechtdoet.nl/agenda/157887/2026-12-19/kerstvakantie-in-het-nationaal-baggermuseum-kom-ontdekken-speuren-en-bouwen",
+      "location": "",
+      "time": "19 december 2026 van 13:30 tot 17:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 0,
+        "inpakker": 3
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
       "title": "Dag 20 Advent – Kerstbeleving ASVZ De Ark",
       "organizer": "",
       "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
@@ -498,6 +402,102 @@
         "inpakker": 0
       },
       "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Laat je inspireren tijdens koffie met...",
+      "organizer": "",
+      "desc": "Samen koffie drinken, mensen ontmoeten en nieuwe kennis opdoen: dat is Koffie met... in het kort. Dus kom langs en laat je verrassen door interessante presentaties en sprekers.",
+      "url": "https://sliedrechtdoet.nl/agenda/118472/2026-12-22/laat-je-inspireren-tijdens-koffie-met",
+      "location": "",
+      "time": "22 december 2026 van 10:30 tot 11:45 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 0
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Koffie met...",
+      "organizer": "",
+      "desc": "Samen koffie drinken, mensen ontmoeten en nieuwe kennis opdoen: dat is Koffie met… in het kort. Dus kom langs en laat je verrassen door interessante presentaties en sprekers.",
+      "url": "https://sliedrechtdoet.nl/agenda/149126/2026-12-22/koffie-met-14",
+      "location": "",
+      "time": "22 december 2026 van 10:30 tot 12:00 uur",
+      "frequency": "wekelijks",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 0
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Informatiepunt Digitale Overheid",
+      "organizer": "",
+      "desc": "We regelen steeds meer online. Het aanvragen van een rijbewijs, paspoort of huurtoeslag of het betalen van een boete. Kun je wel wat hulp gebruiken? Kom langs bij het gratis Informatiepunt Digitale Overheid (IDO). Je bent welkom zonder afspraak.",
+      "url": "https://sliedrechtdoet.nl/agenda/149136/2026-12-22/informatiepunt-digitale-overheid-13",
+      "location": "",
+      "time": "22 december 2026 van 13:00 tot 15:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 0,
+        "buurtgenoot": 0,
+        "inpakker": 3
+      },
+      "dominant_profile": "inpakker"
+    },
+    {
+      "title": "Aangehaakt",
+      "organizer": "",
+      "desc": "Ben je creatief, kom dan gezellig naar Aangehaakt! Er is gelegenheid om patronen uit te wisselen, inspiratie op te doen en van elkaar te leren. Beginner of gevorderde, jong of oud, iedereen is welkom. Neem zelf je wol, haak en/of breiwerk mee, dan zorgen wij voor de koffie en thee.",
+      "url": "https://sliedrechtdoet.nl/agenda/129383/2026-12-22/aangehaakt",
+      "location": "",
+      "time": "22 december 2026 van 14:00 tot 16:00 uur",
+      "frequency": "wekelijks",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 3
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Voorlezen en kleuren in het thema van het boek!",
+      "organizer": "",
+      "desc": "Elke dinsdag van 15:00 - 16:00 uur kun je in de bibliotheek in Sliedrecht luisteren naar de mooiste, grappigste verhalen. Tijdens of na het voorlezen kun je gezellig kleuren in het thema van het boek.",
+      "url": "https://sliedrechtdoet.nl/agenda/133610/2026-12-22/voorlezen-en-kleuren-in-het-thema-van-het-boek",
+      "location": "",
+      "time": "22 december 2026 van 15:00 tot 16:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 0
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Beweeg onder begeleiding",
+      "organizer": "",
+      "desc": "Iedere week bewegen we onder begeleiding van een fysiotherapeut in warm water van 32 graden. We doen speciale oefeningen voor mensen met o.a. reuma.",
+      "url": "https://sliedrechtdoet.nl/agenda/151380/2026-12-22/beweeg-onder-begeleiding",
+      "location": "",
+      "time": "22 december 2026 van 19:30 tot 20:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 0,
+        "buurtgenoot": 0,
+        "inpakker": 3
+      },
+      "dominant_profile": "inpakker"
     },
     {
       "title": "Dag 23 Advent – Koffie drinken in de tuinzaal",
@@ -594,6 +594,22 @@
         "inpakker": 3
       },
       "dominant_profile": "buurtgenoot"
+    },
+    {
+      "title": "Creatieve schrijfworkshop",
+      "organizer": "",
+      "desc": "Ontdek de kracht van het creatief schrijven. Samen met Ditty van Drenth ontdek je de soms verborgen verhalen die in je zitten. In deze workshop schrijven we in elke maand in een ander thema.",
+      "url": "https://sliedrechtdoet.nl/agenda/157893/2026-12-25/creatieve-schrijfworkshop",
+      "location": "",
+      "time": "25 december 2026 van 14:00 tot 16:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 2,
+        "inpakker": 0
+      },
+      "dominant_profile": "ontdekker"
     },
     {
       "title": "Wensput",
