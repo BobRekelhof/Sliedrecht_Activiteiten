@@ -1,5 +1,5 @@
 {
-  "updated_at": "16-12-2026 12:00",
+  "updated_at": "17-12-2026 06:48",
   "source": "https://sliedrechtdoet.nl/agenda",
   "count": 45,
   "activities": [
@@ -7,9 +7,9 @@
       "title": "Taaloefengroep voor vrouwen",
       "organizer": "",
       "desc": "Oefenen met Nederlands lezen, spreken en schrijven op jouw niveau? Samen met andere mensen? De bieb helpt! Kom naar de Taaloefengroep in jouw bibliotheek.Wel vooraf aanmelden aan bij het Taalpunt op locatie Sliedrecht.",
-      "url": "https://sliedrechtdoet.nl/agenda/129393/2026-12-16/taaloefengroep-voor-vrouwen",
+      "url": "https://sliedrechtdoet.nl/agenda/129393/2026-12-17/taaloefengroep-voor-vrouwen",
       "location": "",
-      "time": "16 december 2026 van 09:30 tot 11:00 uur",
+      "time": "17 december 2026 van 09:30 tot 11:00 uur",
       "frequency": "",
       "scores": {
         "buitenmens": 0,
@@ -18,22 +18,6 @@
         "inpakker": 0
       },
       "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Dag 16 Advent – Inloop en ontmoeting in de Moestuin",
-      "organizer": "",
-      "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
-      "url": "https://sliedrechtdoet.nl/agenda/155431/2026-12-16/dag-16-advent--inloop-en-ontmoeting-in-de-moestuin",
-      "location": "",
-      "time": "16 december 2026 van 14:00 tot 16:15 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 1,
-        "buurtgenoot": 3,
-        "inpakker": 2
-      },
-      "dominant_profile": "buurtgenoot"
     },
     {
       "title": "Zet je in beweging met dansplezier.",
@@ -178,6 +162,22 @@
         "inpakker": 3
       },
       "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Kerst braderie in Waerthove",
+      "organizer": "",
+      "desc": "prachtige kerststukjes, zelfgemaakte sieraden, zelfgemaakte decoraties, leuke tassen, leuke kleding en nog veel meer leuke en orginele spulletjes.",
+      "url": "https://sliedrechtdoet.nl/agenda/157909/2026-12-18/kerst-braderie-in-waerthove",
+      "location": "",
+      "time": "18 december 2026 van 09:30 tot 13:30 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 1,
+        "ontdekker": 0,
+        "buurtgenoot": 3,
+        "inpakker": 0
+      },
+      "dominant_profile": "buurtgenoot"
     },
     {
       "title": "Verbeter je digitale vaardigheden met Klik & Tik",
