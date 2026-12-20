@@ -1,56 +1,8 @@
 {
-  "updated_at": "19-12-2026 05:51",
+  "updated_at": "20-12-2026 05:49",
   "source": "https://sliedrechtdoet.nl/agenda",
-  "count": 41,
+  "count": 39,
   "activities": [
-    {
-      "title": "Bezoek de kleine ondernemers fair",
-      "organizer": "",
-      "desc": "Een gezellige fair vol met leuke hebbedingen van de ondernemers uit Sliedrecht.",
-      "url": "https://sliedrechtdoet.nl/agenda/157880/2026-12-19/bezoek-de-kleine-ondernemers-fair",
-      "location": "",
-      "time": "19 december 2026 van 10:00 tot 15:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 2,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "Dag 19 Advent – Kerstgezelligheid tijdens open kerk op de Kerkbuurt",
-      "organizer": "",
-      "desc": "SMPG Sliedrecht (Sociaal Maatschappelijk Platform Geloofsgemeenschappen)brengt verschillende kerken en geloofsgemeenschappen in Sliedrecht samen. Vanuit betrokkenheid bij het dorp zetten zij zich in voor verbinding, omzien naar elkaar en aandacht voor inwoners die een steuntje in de rug kunnen gebruiken. Juist in de donkere dagen voor kerst is er extra aandacht voor ontmoeting, saamhorigheid en ve",
-      "url": "https://sliedrechtdoet.nl/agenda/155435/2026-12-19/dag-19-advent--kerstgezelligheid-tijdens-open-kerk-op-de-kerkbuurt",
-      "location": "",
-      "time": "19 december 2026 van 11:00 tot 15:30 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "Kerstvakantie in het Nationaal Baggermuseum: kom ontdekken, speuren en bouwen!",
-      "organizer": "",
-      "desc": "Openingstijden in de kerstvakantie (13.30 – 17.00 uur): zaterdag 19 december, woensdag 23 december, woensdag 30 december, zaterdag 2 januari 2027.",
-      "url": "https://sliedrechtdoet.nl/agenda/157887/2026-12-19/kerstvakantie-in-het-nationaal-baggermuseum-kom-ontdekken-speuren-en-bouwen",
-      "location": "",
-      "time": "19 december 2026 van 13:30 tot 17:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 0,
-        "inpakker": 3
-      },
-      "dominant_profile": "ontdekker"
-    },
     {
       "title": "Dag 20 Advent – Kerstbeleving ASVZ De Ark",
       "organizer": "",
@@ -258,6 +210,22 @@
         "inpakker": 0
       },
       "dominant_profile": "buurtgenoot"
+    },
+    {
+      "title": "Kerstvakantie in het Nationaal Baggermuseum: kom ontdekken, speuren en bouwen!",
+      "organizer": "",
+      "desc": "Openingstijden in de kerstvakantie (13.30 – 17.00 uur): zaterdag 19 december, woensdag 23 december, woensdag 30 december, zaterdag 2 januari 2027.",
+      "url": "https://sliedrechtdoet.nl/agenda/157887/2026-12-23/kerstvakantie-in-het-nationaal-baggermuseum-kom-ontdekken-speuren-en-bouwen",
+      "location": "",
+      "time": "19 december 2026 van 13:30 tot 17:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 0,
+        "inpakker": 3
+      },
+      "dominant_profile": "ontdekker"
     },
     {
       "title": "Ciska's (creatieve) tuintje",
