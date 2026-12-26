@@ -1,136 +1,8 @@
 {
-  "updated_at": "25-12-2026 07:15",
+  "updated_at": "26-12-2026 06:53",
   "source": "https://sliedrechtdoet.nl/agenda",
-  "count": 37,
+  "count": 35,
   "activities": [
-    {
-      "title": "Digitaal inloopspreekuur in de bieb!",
-      "organizer": "",
-      "desc": "Vragen over je mobiele telefoon, laptop, tablet en e-reader? Hulp nodig bij het gebruik van de bibliotheek apps? De bieb helpt! Kom gratis met al jouw digitale vragen naar het digitaal inloopspreekuur in jouw bibliotheek. Je bent welkom zonder afspraak.",
-      "url": "https://sliedrechtdoet.nl/agenda/118856/2026-12-25/digitaal-inloopspreekuur-in-de-bieb",
-      "location": "",
-      "time": "25 december 2026 van 09:30 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 3,
-        "inpakker": 3
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Verbeter je digitale vaardigheden met Klik & Tik",
-      "organizer": "",
-      "desc": "In je eigen tempo leren omgaan met computers en internet? Met meer zekerheid mailen, het internet op, iets online kopen of een reis plannen? De bieb helpt! Kom naar de gratis cursus Klik & Tik. Meld je eerst aan bij het Taalpunt of aan de balie in de bieb. Deelname gratis. Doorlopende cursus dus instappen wanneer je zelf wil.",
-      "url": "https://sliedrechtdoet.nl/agenda/118859/2026-12-25/verbeter-je-digitale-vaardigheden-met-klik-tik",
-      "location": "",
-      "time": "25 december 2026 van 10:00 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 0,
-        "inpakker": 1
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Ukkie Drive-in Voorleesfeest",
-      "organizer": "",
-      "desc": "Wil je dat nog meer mensen meedoen? Nodig ze uit!",
-      "url": "https://sliedrechtdoet.nl/agenda/129967/2026-12-25/ukkie-drive-in-voorleesfeest",
-      "location": "",
-      "time": "25 december 2026 van 10:00 tot 11:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 1,
-        "ontdekker": 0,
-        "buurtgenoot": 3,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "kom gerust eens langs",
-      "organizer": "",
-      "desc": "Wil je dat nog meer mensen meedoen? Nodig ze uit!",
-      "url": "https://sliedrechtdoet.nl/agenda/151865/2026-12-25/kom-gerust-eens-langs",
-      "location": "",
-      "time": "25 december 2026 van 10:00 tot 12:00 uur",
-      "frequency": "wekelijks",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 0,
-        "inpakker": 0
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "Vier de Kerst met ons!",
-      "organizer": "",
-      "desc": "Met elkaar zingen we mooie kerstliederen en luisteren naar een boodschap n.a.v. Kerst in de Bijbel. Voor de kinderen is er een apart programma.",
-      "url": "https://sliedrechtdoet.nl/agenda/157275/2026-12-25/vier-de-kerst-met-ons",
-      "location": "",
-      "time": "25 december 2026 van 10:30 tot 12:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 1,
-        "inpakker": 0
-      },
-      "dominant_profile": "ontdekker"
-    },
-    {
-      "title": "Geniet van een tosti in de moestuin",
-      "organizer": "",
-      "desc": "Met heerlijk weer kan dat zelfs buiten op de tuin.",
-      "url": "https://sliedrechtdoet.nl/agenda/152902/2026-12-25/geniet-van-een-tosti-in-de-moestuin",
-      "location": "",
-      "time": "25 december 2026 van 12:00 tot 13:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 3,
-        "ontdekker": 1,
-        "buurtgenoot": 1,
-        "inpakker": 2
-      },
-      "dominant_profile": "buitenmens"
-    },
-    {
-      "title": "Samen genieten van het Kerstdiner",
-      "organizer": "",
-      "desc": "Samen met steun via Stichting MBO Drechtsteden, organiseren Pand33 en Kerk op Straat haar jaarlijkse kerstdiner! Gezellig om samen te komen of om Kerst niet alleen te vieren. Hartelijk welkom! Schrijf u wel even in via de knop onder dit bericht!",
-      "url": "https://sliedrechtdoet.nl/agenda/157276/2026-12-25/samen-genieten-van-het-kerstdiner",
-      "location": "",
-      "time": "25 december 2026 van 13:00 tot 15:00 uur",
-      "frequency": "jaarlijks",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 0,
-        "buurtgenoot": 3,
-        "inpakker": 3
-      },
-      "dominant_profile": "buurtgenoot"
-    },
-    {
-      "title": "Creatieve schrijfworkshop",
-      "organizer": "",
-      "desc": "Ontdek de kracht van het creatief schrijven. Samen met Ditty van Drenth ontdek je de soms verborgen verhalen die in je zitten. In deze workshop schrijven we in elke maand in een ander thema.",
-      "url": "https://sliedrechtdoet.nl/agenda/157893/2026-12-25/creatieve-schrijfworkshop",
-      "location": "",
-      "time": "25 december 2026 van 14:00 tot 16:00 uur",
-      "frequency": "",
-      "scores": {
-        "buitenmens": 0,
-        "ontdekker": 3,
-        "buurtgenoot": 2,
-        "inpakker": 0
-      },
-      "dominant_profile": "ontdekker"
-    },
     {
       "title": "Elke maandag: Gezellige ontmoetingsmorgen",
       "organizer": "",
@@ -356,6 +228,86 @@
       "dominant_profile": "buurtgenoot"
     },
     {
+      "title": "Digitaal inloopspreekuur in de bieb!",
+      "organizer": "",
+      "desc": "Vragen over je mobiele telefoon, laptop, tablet en e-reader? Hulp nodig bij het gebruik van de bibliotheek apps? De bieb helpt! Kom gratis met al jouw digitale vragen naar het digitaal inloopspreekuur in jouw bibliotheek. Je bent welkom zonder afspraak.",
+      "url": "https://sliedrechtdoet.nl/agenda/118856/2027-01-01/digitaal-inloopspreekuur-in-de-bieb",
+      "location": "",
+      "time": "1 januari 2027 van 09:30 tot 12:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 3,
+        "inpakker": 3
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Verbeter je digitale vaardigheden met Klik & Tik",
+      "organizer": "",
+      "desc": "In je eigen tempo leren omgaan met computers en internet? Met meer zekerheid mailen, het internet op, iets online kopen of een reis plannen? De bieb helpt! Kom naar de gratis cursus Klik & Tik. Meld je eerst aan bij het Taalpunt of aan de balie in de bieb. Deelname gratis. Doorlopende cursus dus instappen wanneer je zelf wil.",
+      "url": "https://sliedrechtdoet.nl/agenda/118859/2027-01-01/verbeter-je-digitale-vaardigheden-met-klik-tik",
+      "location": "",
+      "time": "1 januari 2027 van 10:00 tot 12:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 0,
+        "inpakker": 1
+      },
+      "dominant_profile": "ontdekker"
+    },
+    {
+      "title": "Ukkie Drive-in Voorleesfeest",
+      "organizer": "",
+      "desc": "Wil je dat nog meer mensen meedoen? Nodig ze uit!",
+      "url": "https://sliedrechtdoet.nl/agenda/129967/2027-01-01/ukkie-drive-in-voorleesfeest",
+      "location": "",
+      "time": "1 januari 2027 van 10:00 tot 11:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 1,
+        "ontdekker": 0,
+        "buurtgenoot": 3,
+        "inpakker": 0
+      },
+      "dominant_profile": "buurtgenoot"
+    },
+    {
+      "title": "kom gerust eens langs",
+      "organizer": "",
+      "desc": "Wil je dat nog meer mensen meedoen? Nodig ze uit!",
+      "url": "https://sliedrechtdoet.nl/agenda/151865/2027-01-01/kom-gerust-eens-langs",
+      "location": "",
+      "time": "1 januari 2027 van 10:00 tot 12:00 uur",
+      "frequency": "wekelijks",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 0,
+        "buurtgenoot": 0,
+        "inpakker": 0
+      },
+      "dominant_profile": "buurtgenoot"
+    },
+    {
+      "title": "Geniet van een tosti in de moestuin",
+      "organizer": "",
+      "desc": "Met heerlijk weer kan dat zelfs buiten op de tuin.",
+      "url": "https://sliedrechtdoet.nl/agenda/152902/2027-01-01/geniet-van-een-tosti-in-de-moestuin",
+      "location": "",
+      "time": "1 januari 2027 van 12:00 tot 13:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 3,
+        "ontdekker": 1,
+        "buurtgenoot": 1,
+        "inpakker": 2
+      },
+      "dominant_profile": "buitenmens"
+    },
+    {
       "title": "Spelletjesmiddag in de bibliotheek",
       "organizer": "",
       "desc": "Elke even vrijdag organiseren wij een spelletjesmiddag in de bibliotheek. Iedereen is welkom! Met elkaar maken we er een leuke middag van, de koffie en thee staat klaar! Kom je een nieuw spel uit proberen?",
@@ -514,6 +466,22 @@
         "inpakker": 0
       },
       "dominant_profile": "buitenmens"
+    },
+    {
+      "title": "Creatieve schrijfworkshop",
+      "organizer": "",
+      "desc": "Ontdek de kracht van het creatief schrijven. Samen met Ditty van Drenth ontdek je de soms verborgen verhalen die in je zitten. In deze workshop schrijven we in elke maand in een ander thema.",
+      "url": "https://sliedrechtdoet.nl/agenda/157893/2027-01-29/creatieve-schrijfworkshop",
+      "location": "",
+      "time": "29 januari 2027 van 14:00 tot 16:00 uur",
+      "frequency": "",
+      "scores": {
+        "buitenmens": 0,
+        "ontdekker": 3,
+        "buurtgenoot": 2,
+        "inpakker": 0
+      },
+      "dominant_profile": "ontdekker"
     },
     {
       "title": "Dementie beter begrijpen",
